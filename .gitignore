@@ -1,0 +1,37 @@
+# Python and editor state
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+build/
+dist/
+*.egg-info/
+.vscode/
+.idea/
+.obsidian/
+.env
+.env.*
+*.pem
+*.key
+Thumbs.db
+.DS_Store
+
+# Research drafts, local material and generated outputs
+*.docx
+*.pdf
+*.tex
+/local/
+/resources/
+/writing-rules.md
+/docs/*
+!/docs/reproduction.md
+/dataset/*
+!/dataset/adult.data
+!/dataset/README.md
+/figures/*
+!/figures/README.md
